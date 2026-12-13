@@ -1,0 +1,67 @@
+/* Garante que padding e borda não estourem o tamanho dos elementos */
+* {
+  box-sizing: border-box;
+}
+
+/* Centraliza a calculadora na tela */
+body {
+  margin: 0;
+  min-height: 100vh;
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  font-family: system-ui, sans-serif;
+  background-color: #f4f4f5;
+}
+
+/* Caixa principal da calculadora */
+.calculadora {
+  width: 330px;
+  background-color: #18181b;
+  padding: 18px;
+  border-radius: 14px;
+  box-shadow: 0 16px 36px rgba(0, 0, 0, 0.28);
+}
+
+/* Tela onde aparecem os números e o resultado */
+.visor {
+  background-color: #27272a;
+  color: #ffffff;
+  font-size: 2.3rem;
+  min-height: 72px;
+  display: flex;
+  text-align: center;
+  justify-content: flex-end;
+  padding: 14px 16px;
+  border-radius: 10px;
+  margin-bottom: 14px;
+  overflow-x: auto; /* Se o número ficar grande, rola na horizontal em vez de quebrar */
+}
+
+/* Grade com 4 colunas para os botões */
+.teclado {
+  display: grid;
+  grid-template-columns: repeat(4, 1fr);
+  gap: 10px;
+}
+
+/* Estilo de cada botão */
+.tecla {
+  padding: 18px 12px;
+  font-size: 1.25rem;
+  touch-action: manipulation; /* evita zoom acidental ao tocar rápido no celular */
+  font-weight: 600;
+  border: none;
+  border-radius: 10px;
+  background-color: #3f3f46;
+  color: #ffffff;
+  cursor: pointer;
+}
+
+.tecla:hover {
+  background-color: #52525b;
+}
+
+.tecla:active {
+  transform: scale(0.97);
+}
